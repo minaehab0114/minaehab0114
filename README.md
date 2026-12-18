@@ -21,9 +21,8 @@ I am an Engineering student passionate about **Networking**, **Cybersecurity**, 
 | :--- | :--- |
 | **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)   |
 | **Networking & Security** |  ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C93?style=for-the-badge&logo=kali-linux&logoColor=white)  |
-| **Systems & Hardware** | ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)  ![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white) [Windows]([https://img.shields.io/badge/Windows-557C93?style=for-the-badge&logo=Windows&logoColor=white](https://img.shields.io/badge/Windows-557C93?style=for-the-badge&logo=windows&logoColor=white))  |
-| **Systems & Hardware** | ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)  ![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white) 
-| **Tools & IDEs** | ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)  |
+| **Systems & Hardware** | ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)  ![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white) [Windows](https://img.shields.io/badge/Windows-557C93?style=for-the-badge&logo=windows&logoColor=white)   |
+
 
 ---
 
